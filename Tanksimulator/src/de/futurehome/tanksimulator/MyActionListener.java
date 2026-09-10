@@ -14,13 +14,33 @@ public class MyActionListener implements ActionListener {
 		if (obj == f.btnBeenden)
 			System.exit(0);
 		
-		if (obj == f.btnEinfuellen) {
+		
+		
+		
+		
+		
+		
+		 if (obj == f.btnEinfuellen) {
 			 double fuellstand = f.myTank.getFuellstand();
 			 fuellstand = fuellstand + 5;
 			 f.myTank.setFuellstand(fuellstand);
 
 			 f.lblFuellstand.setText(""+fuellstand);
+			 
+		} else {
+			 double fuellstand = f.myTank.getFuellstand();
+			 fuellstand = fuellstand - 2;
+			 f.myTank.setFuellstand(fuellstand);
+
+			 f.lblFuellstand.setText(""+fuellstand);
+	
+			
+				
+				
+				 
+			}
+				 
+				
 		}
 
 	}
-}

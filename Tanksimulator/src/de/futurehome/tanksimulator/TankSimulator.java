@@ -15,10 +15,12 @@ public class TankSimulator extends Frame {
 	
 	private Label lblUeberschrift = new Label("Tank-Simulator");
 	public  Label lblFuellstand = new Label("     ");
+
 	
 	public Button btnBeenden = new Button("Beenden");
 	public Button btnEinfuellen = new Button("Einf�llen");
 	public Button btnVerbrauchen = new Button("Verbrauchen");
+	public Button btnZurueckstzen = new Button("Zurücksetzen");
 	
 	private Panel pnlNorth = new Panel();
 	private Panel pnlCenter = new Panel(new FlowLayout());
@@ -37,6 +39,7 @@ public class TankSimulator extends Frame {
 		this.pnlSouth.add(this.btnEinfuellen);
 		this.pnlSouth.add(this.btnVerbrauchen);
 		this.pnlSouth.add(this.btnBeenden);
+		this.pnlSouth.add(this.btnZurueckstzen);
 		this.add(this.pnlNorth, BorderLayout.NORTH);
 		this.add(this.pnlCenter, BorderLayout.CENTER);
 		this.add(this.pnlSouth, BorderLayout.SOUTH);
@@ -47,6 +50,8 @@ public class TankSimulator extends Frame {
 		this.btnEinfuellen.addActionListener(myActionListener);
 		this.btnVerbrauchen.addActionListener(myActionListener);
 		this.btnBeenden.addActionListener(myActionListener);
+		this.btnZurueckstzen.addActionListener(myActionListener);
+		
 	}
 
 	public static void main(String argv[]) {

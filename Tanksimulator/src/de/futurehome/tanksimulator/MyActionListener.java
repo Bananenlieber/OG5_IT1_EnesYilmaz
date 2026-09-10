@@ -27,20 +27,26 @@ public class MyActionListener implements ActionListener {
 
 			 f.lblFuellstand.setText(""+fuellstand);
 			 
-		} else {
+		} 
+		 if (obj == f.btnVerbrauchen) {
 			 double fuellstand = f.myTank.getFuellstand();
 			 fuellstand = fuellstand - 2;
 			 f.myTank.setFuellstand(fuellstand);
 
 			 f.lblFuellstand.setText(""+fuellstand);
-	
+		 }
+			 if (obj == f.btnZurueckstzen) {
+				 double fuellstand = f.myTank.getFuellstand();
+			fuellstand = 0;
+			 f.myTank.setFuellstand(fuellstand);
+			f.lblFuellstand.setText(""+fuellstand);
+			 
+				
+			  	
+				} 
 			
-				
-				
-				 
-			}
-				 
+		}	 
 				
 		}
 
-	}
+	
